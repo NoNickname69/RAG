@@ -1,0 +1,50 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual Environment
+venv/
+env/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+env/
+
+# VS Code
+.vscode/
+
+# FAISS Index
+faiss_index/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+.cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary
+*.tmp

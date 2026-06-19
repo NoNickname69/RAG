@@ -1,0 +1,18 @@
+RAG project
+name = "rag-trial"
+version = "0.3.1"
+description = "This is a RAG project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [langchain
+langchain_community
+langchain_core
+langchain_groq
+langchain_huggingface
+langchain_ollama
+langchain-text-splitters
+langchain_classic
+faiss-cpu
+pypdf
+streamlit
+python_dotenv]

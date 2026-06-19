@@ -1,0 +1,12 @@
+langchain
+langchain_community
+langchain_core
+langchain_groq
+langchain_huggingface
+langchain_ollama
+langchain-text-splitters
+langchain_classic
+faiss-cpu
+pypdf
+streamlit
+python_dotenv
